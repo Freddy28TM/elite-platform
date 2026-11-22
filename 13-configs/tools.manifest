@@ -1,0 +1,39 @@
+# Tool manifest read by 11-scripts/bootstrap.sh and lab-doctor.sh
+# Format: name|command-to-check|method|package|purpose
+# method: apt = apt package, go = go install path, manual = see 10-tools/README.md
+#
+# Foundations
+git|git|apt|git|Version control
+gh|gh|apt|gh|GitHub command line
+python3|python3|apt|python3|Scripting
+podman|podman|apt|podman|Containers for practice targets
+#
+# Networking
+nmap|nmap|apt|nmap|Port scanning and service detection
+tcpdump|tcpdump|apt|tcpdump|Packet capture (CLI)
+wireshark|wireshark|apt|wireshark|Packet analysis (GUI)
+#
+# Web and bug bounty (check each program's rules before using automated tools)
+burpsuite|burpsuite|apt|burpsuite|Intercepting proxy
+ffuf|ffuf|apt|ffuf|Web fuzzer
+gobuster|gobuster|apt|gobuster|Directory and DNS brute forcing
+nikto|nikto|apt|nikto|Web server misconfiguration scanner
+sqlmap|sqlmap|apt|sqlmap|SQL injection testing (authorized targets only)
+subfinder|subfinder|go|github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest|Passive subdomain discovery
+httpx|httpx|go|github.com/projectdiscovery/httpx/cmd/httpx@latest|HTTP probing
+nuclei|nuclei|go|github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest|Template-based scanner
+gau|gau|go|github.com/lc/gau/v2/cmd/gau@latest|Known URL discovery
+waybackurls|waybackurls|go|github.com/tomnomnom/waybackurls@latest|Archived URL discovery
+assetfinder|assetfinder|go|github.com/tomnomnom/assetfinder@latest|Related domain discovery
+#
+# Exploitation and passwords (own lab only)
+metasploit|msfconsole|apt|metasploit-framework|Exploitation framework
+hydra|hydra|apt|hydra|Online password testing
+john|john|apt|john|Offline password cracking
+hashcat|hashcat|apt|hashcat|Hash cracking
+#
+# Reverse engineering
+gdb|gdb|apt|gdb|Debugger
+radare2|r2|apt|radare2|Reverse engineering framework
+ghidra|ghidra|apt|ghidra|Decompiler and RE suite
+binwalk|binwalk|apt|binwalk|Firmware analysis

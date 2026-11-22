@@ -1,15 +1,19 @@
-# Virtual environments
+# ============================================================
+# Elite Platform .gitignore
+# Rule of thumb: this repo is PUBLIC. Anything that came from a
+# real target, or that is big/third-party, stays out of git.
+# ============================================================
+
+# --- Python ---
 venv/
 .venv/
 env/
-
-# Python cache
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 
-# Sensitive data
+# --- Secrets ---
 *.key
 *.pem
 *.crt
@@ -17,93 +21,52 @@ __pycache__/
 credentials/
 secrets/
 
-# Large files
+# --- Large files, models, images ---
 *.iso
 *.img
 *.vmdk
 *.qcow2
+*.gguf
+*.safetensors
 
-# Wordlists (too large for git)
+# --- Data that must never go public ---
 wordlists/
-*.txt
-!requirements.txt
-
-# Evidence
+vm-images/
+backups/
 evidence/
 screenshots/
 reports/
-
-# VM images
-vm-images/
-
-# Malware samples
 samples/malware/
-
-# Logs
 logs/
 *.log
+*.txt
+!requirements.txt
+!tools.txt
+*.har
+*.pcap
+*.pcapng
 
-# OS files
+# --- Real bug-bounty target data (private) ---
+04-bug-bounty/recon/
+04-bug-bounty/scans/
+04-bug-bounty/targets/*/*/recon/
+04-bug-bounty/targets/*/*/scans/
+# Everything under a live or archived real target stays local.
+# (Files already tracked before this rule are unaffected.)
+04-bug-bounty/targets/01-active/*/
+04-bug-bounty/targets/02-old/*/
+!04-bug-bounty/targets/*/.gitkeep
+
+# --- Third-party code (reinstall with 11-scripts/bootstrap.sh) ---
+10-tools/*/*/
+05-reverse-engineering/practice/
+05-reverse-engineering/analysis/
+
+# --- Editor / OS / junk ---
 .DS_Store
 Thumbs.db
-
-# IDE
 .vscode/
 .idea/
 *.swp
-
-# Backup
-backups/
-
-# Analysis output
-reverse-engineering/analysis/
-reverse-engineering/venv/
-tools/*/venv/
-
-# Cloned external tools (use git clone to get them)
-tools/reverse-engineering/gef/
-tools/reverse-engineering/pwndbg/
-tools/reverse-engineering/peda/
-tools/reverse-engineering/ROPgadget/
-tools/reverse-engineering/rizin/
-tools/reverse-engineering/ghidra-scripts/
-
-# GDB history
+*.bak
 .gdb_history
-
-# Cloned external tools
-tools/reverse-engineering/gef/
-tools/reverse-engineering/pwndbg/
-tools/reverse-engineering/peda/
-tools/reverse-engineering/ROPgadget/
-tools/reverse-engineering/rizin/
-tools/reverse-engineering/ghidra-scripts/
-.gdb_history
-reverse-engineering/practice/
-reverse-engineering/practice/
-
-# Embedded tools (use git clone to reinstall)
-tools/bugbounty/assetfinder/
-tools/bugbounty/ffuf/
-tools/bugbounty/gau/
-tools/bugbounty/httpx/
-tools/bugbounty/nuclei/
-tools/bugbounty/subfinder/
-tools/bugbounty/waybackurls/
-
-# Embedded repos (new paths after reorganization)
-05-reverse-engineering/practice/ctf/ctf-challenges/
-05-reverse-engineering/practice/ctf/ctf-tools/
-10-tools/bugbounty/assetfinder/
-10-tools/bugbounty/ffuf/
-10-tools/bugbounty/gau/
-10-tools/bugbounty/httpx/
-10-tools/bugbounty/nuclei/
-10-tools/bugbounty/subfinder/
-10-tools/bugbounty/waybackurls/
-10-tools/reverse-engineering/ROPgadget/
-10-tools/reverse-engineering/gef/
-10-tools/reverse-engineering/ghidra-scripts/
-10-tools/reverse-engineering/peda/
-10-tools/reverse-engineering/pwndbg/
-10-tools/reverse-engineering/rizin/

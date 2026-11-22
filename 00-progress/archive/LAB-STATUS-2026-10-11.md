@@ -81,7 +81,7 @@ Status: All commits pushed
 
 Credentials:
 - Username: Freddy28TM
-- Email: freddymaina2812@gmail.com
+- Email: <email removed>
 - GitHub CLI authenticated
 
 ---
