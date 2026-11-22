@@ -48,10 +48,10 @@ Location: `02-linux/rhcsa-study/`. `02-linux/linux-study/` is a lighter beginner
 
 | # | Module | You will be able to | Status |
 |---|--------|--------------------|--------|
-| B.01 | How networks work (OSI, TCP/IP) | Trace a packet end to end | ⬜ |
-| B.02 | Addressing and subnetting | Subnet by hand | ⬜ |
-| B.03 | DNS | Query and reason about DNS records | ⬜ |
-| B.04 | HTTP and TLS | Read an HTTP exchange and a certificate | ⬜ |
+| B.01 | How networks work (OSI, TCP/IP) | Trace a packet end to end | 🟡 |
+| B.02 | Addressing and subnetting | Subnet by hand | 🟡 |
+| B.03 | DNS | Query and reason about DNS records | 🟡 |
+| B.04 | HTTP and TLS | Read an HTTP exchange and a certificate | 🟡 |
 | B.05 | Packet analysis | Capture and filter with tcpdump and Wireshark | ⬜ |
 | B.06 | Scanning with nmap | Scan safely and interpret results | 🟡 |
 | B.07 | Firewalls and segmentation | Design a simple segmented lab network | ⬜ |
