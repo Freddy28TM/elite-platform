@@ -1,0 +1,4 @@
+# Nmap 7.98 scan initiated Fri Oct 16 18:18:31 2026 as: nmap -p- --min-rate 5000 -T4 -oA /home/fredrick/cybersecurity/elite-platform/06-red-team/12-labs/metasploitable2/scans/allports 192.168.56.141
+Host: 192.168.56.141 ()	Status: Up
+Host: 192.168.56.141 ()	Ports: 21/open/tcp//ftp///, 22/open/tcp//ssh///, 23/open/tcp//telnet///, 25/open/tcp//smtp///, 53/open/tcp//domain///, 80/open/tcp//http///, 111/open/tcp//rpcbind///, 139/open/tcp//netbios-ssn///, 445/open/tcp//microsoft-ds///, 3306/open/tcp//mysql///, 5900/open/tcp//vnc///
+# Nmap done at Fri Oct 16 18:18:58 2026 -- 1 IP address (1 host up) scanned in 26.74 seconds

@@ -1,0 +1,4 @@
+# Nmap 7.98 scan initiated Fri Oct 16 18:50:13 2026 as: nmap -sC -sV -Pn -p 21,22,23,25,53,80,111,139,445,3306,5900 -oA /home/fredrick/cybersecurity/elite-platform/06-red-team/12-labs/metasploitable2/scans/detail 192.168.56.141
+Host: 192.168.56.141 ()	Status: Up
+Host: 192.168.56.141 ()	Ports: 21/open/tcp//ftp//vsftpd 2.3.4/, 22/open/tcp//ssh//OpenSSH 4.7p1 Debian 8ubuntu1 (protocol 2.0)/, 23/open/tcp//telnet//Linux telnetd/, 25/open/tcp//smtp//Postfix smtpd/, 53/open/tcp//domain//ISC BIND 9.4.2/, 80/open/tcp//http//Apache httpd 2.2.8 ((Ubuntu) DAV|2)/, 111/open/tcp//rpcbind//2 (RPC #100000)/, 139/open/tcp//netbios-ssn//Samba smbd 3.X - 4.X (workgroup: WORKGROUP)/, 445/open/tcp//netbios-ssn//Samba smbd 3.0.20-Debian (workgroup: WORKGROUP)/, 3306/open/tcp//mysql//MySQL 5.0.51a-3ubuntu5/, 5900/open/tcp//vnc//VNC (protocol 3.3)/
+# Nmap done at Fri Oct 16 18:50:35 2026 -- 1 IP address (1 host up) scanned in 22.09 seconds
