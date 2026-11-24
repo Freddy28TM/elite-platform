@@ -29,7 +29,7 @@ echo "    Found: $(wc -l < "$OUT/subdomains.txt") subdomains"
 
 # Step 2: Check live hosts
 echo "[+] Step 2: Checking live hosts..."
-cat "$OUT/subdomains.txt" | httpx -silent -o "$OUT/live_hosts.txt" 2>/dev/null
+cat "$OUT/subdomains.txt" | httpx-toolkit -silent -o "$OUT/live_hosts.txt" 2>/dev/null
 echo "    Live: $(wc -l < "$OUT/live_hosts.txt") hosts"
 
 # Step 3: URL discovery
@@ -41,7 +41,7 @@ echo "    URLs: $(wc -l < "$OUT/urls.txt")"
 
 # Step 4: Technology fingerprinting
 echo "[+] Step 4: Technology fingerprinting..."
-cat "$OUT/live_hosts.txt" | httpx -silent -tech-detect -o "$OUT/tech.txt" 2>/dev/null
+cat "$OUT/live_hosts.txt" | httpx-toolkit -silent -tech-detect -o "$OUT/tech.txt" 2>/dev/null
 
 # Summary
 echo ""

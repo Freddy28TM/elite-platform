@@ -39,7 +39,7 @@ echo "    Clean: $(wc -l < "$OUT/subdomains_clean.txt")"
 
 # Step 3: Check live hosts (only clean subs)
 echo "[+] Step 3: Checking live hosts..."
-cat "$OUT/subdomains_clean.txt" | httpx -silent -o "$OUT/live_hosts.txt" 2>/dev/null
+cat "$OUT/subdomains_clean.txt" | httpx-toolkit -silent -o "$OUT/live_hosts.txt" 2>/dev/null
 echo "    Live: $(wc -l < "$OUT/live_hosts.txt")"
 
 # Step 4: URL discovery from live hosts

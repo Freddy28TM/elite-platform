@@ -20,9 +20,9 @@ gobuster|gobuster|apt|gobuster|Directory and DNS brute forcing
 nikto|nikto|apt|nikto|Web server misconfiguration scanner
 sqlmap|sqlmap|apt|sqlmap|SQL injection testing (authorized targets only)
 subfinder|subfinder|go|github.com/projectdiscovery/subfinder/v2/cmd/subfinder@latest|Passive subdomain discovery
-httpx|httpx|go|github.com/projectdiscovery/httpx/cmd/httpx@latest|HTTP probing
-nuclei|nuclei|go|github.com/projectdiscovery/nuclei/v3/cmd/nuclei@latest|Template-based scanner
-gau|gau|go|github.com/lc/gau/v2/cmd/gau@latest|Known URL discovery
+httpx-toolkit|httpx-toolkit|apt|httpx-toolkit|HTTP probing (ProjectDiscovery httpx)
+nuclei|nuclei|apt|nuclei|Template-based scanner
+# optional, no apt package, Go download unreliable here: gau|gau|go|github.com/lc/gau/v2/cmd/gau@latest|Known URL discovery
 waybackurls|waybackurls|go|github.com/tomnomnom/waybackurls@latest|Archived URL discovery
 assetfinder|assetfinder|go|github.com/tomnomnom/assetfinder@latest|Related domain discovery
 #
