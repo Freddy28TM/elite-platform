@@ -64,7 +64,7 @@ Location: `03-networking/`. Notes already exist in `06-red-team/01-recon/`; move
 |---|--------|--------------------|--------|
 | C.00 | Project foundation and rules of engagement | Read a policy and write `SCOPE.md` | 🟡 |
 | C.01 | Web foundations | Explain how HTTP, cookies, sessions work | 🟡 |
-| C.02 | Burp Suite | Intercept, modify, replay requests | ⬜ |
+| C.02 | Burp Suite | Intercept, modify, replay requests | 🟡 |
 | C.03 | Core vulnerabilities | Find and explain XSS, SQLi, IDOR, CSRF, SSRF, auth flaws | ⬜ |
 | C.04 | APIs and modern apps | Test REST and GraphQL | ⬜ |
 | C.05 | Reconnaissance | Map an attack surface within scope | ⬜ |
