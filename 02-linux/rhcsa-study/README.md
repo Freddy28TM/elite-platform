@@ -3,7 +3,7 @@
 Everything you need to pass Red Hat Certified System Administrator (EX200).
 
 **Target:** RHCSA certification
-**Base Distro:** Parrot OS (Debian-based, RHCSA is RHEL-based, ~95% overlap)
+**Base Distro:** Parrot OS for Modules 01-03; a Rocky Linux 10 VM from Module 04 on (see `00-orientation/lab-zero-rhel-vm.md`)
 **Duration:** 8 weeks
 **Essential commands:** 65 total
 
