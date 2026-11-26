@@ -85,7 +85,7 @@ virt-install \
   --cpu host-passthrough \
   --disk path=/data/vm-images/libvirt/rhcsa-lab.qcow2,size=30,format=qcow2,bus=virtio \
   --cdrom /data/vm-images/isos/Rocky-10.3-x86_64-minimal.iso \
-  --os-variant rocky10 \
+  --os-variant rhel10.0 \
   --network network=default,model=virtio \
   --graphics spice \
   --boot hd,cdrom
