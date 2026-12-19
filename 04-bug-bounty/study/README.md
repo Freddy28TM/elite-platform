@@ -7,7 +7,7 @@
 - [x] Stage 0: Project Foundation
 - [ ] Stage 1: Web Foundations
 - [ ] Stage 2: Burp Suite & Manual Testing
-- [ ] Stage 3: Core Web Vulnerabilities
+- [~] Stage 3: Core Web Vulnerabilities (draft lessons written)
 - [ ] Stage 4: APIs & Modern Applications
 - [ ] Stage 5: Reconnaissance & Attack-Surface Mapping
 - [ ] Stage 6: Vulnerability Validation
