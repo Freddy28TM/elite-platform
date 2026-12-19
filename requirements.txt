@@ -1,0 +1,8 @@
+# Core reverse-engineering / exploit-dev toolkit for the repo venv (venv/).
+# Rebuild: python3.13 -m venv venv && venv/bin/pip install -r requirements.txt
+frida-tools==14.11.0
+keystone-engine==0.9.2
+lief==1.0.0
+pwntools==4.15.0
+r2pipe==1.9.8
+ropper==1.13.13

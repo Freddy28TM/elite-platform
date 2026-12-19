@@ -50,8 +50,8 @@ elite-platform/
 ├── 04-bug-bounty/          Web and API testing course, targets, scripts
 ├── 05-reverse-engineering/ Binary analysis and exploit development
 ├── 06-red-team/            Offensive operations course
-├── 07-blue-team/           Detection, IR, forensics
-├── 08-grc/                 Governance, risk, compliance
+├── 07-blue-team/           Detection, IR, forensics (planned)
+├── 08-grc/                 Governance, risk, compliance (planned)
 ├── 09-infrastructure/      Lab network and practice targets
 ├── 10-tools/               Notes on third-party tools (not in git)
 ├── 11-scripts/             Automation: bootstrap, doctor, new-target, new-lesson, status

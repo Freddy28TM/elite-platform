@@ -67,8 +67,8 @@ git add -A && git commit -m "describe what you learned or built"
 | `04-bug-bounty/` | Web and API testing course, targets, scripts |
 | `05-reverse-engineering/` | Binary analysis and exploit development |
 | `06-red-team/` | Offensive operations course |
-| `07-blue-team/` | Detection, incident response, forensics |
-| `08-grc/` | Governance, risk, compliance |
+| `07-blue-team/` | Detection, incident response, forensics — *planned, no lessons yet* |
+| `08-grc/` | Governance, risk, compliance — *planned, no lessons yet* |
 | `09-infrastructure/` | Lab network and vulnerable practice targets |
 | `10-tools/` | Notes on third-party tools (the tools themselves are not in git) |
 | `11-scripts/` | Automation: bootstrap, doctor, new-target, new-lesson, status |
