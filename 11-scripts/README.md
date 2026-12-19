@@ -22,7 +22,7 @@ Automation for the platform. All scripts are safe to re-run and print what they 
 
 ## Older scripts
 
-`04-bug-bounty/scripts/` holds earlier recon scripts (`recon.sh`, `recon_v2.sh`, `subdomain_enum.sh`, and the lab start/stop helpers). Before using any of them on a real target, make sure the target's `SCOPE.md` allows automation and respects its rate limit.
+`04-bug-bounty/scripts/recon.sh` is the single recon pipeline (it replaced `recon_v2.sh`, `subdomain_enum.sh` and `clean_subdomains.sh`). It refuses to run unless the target has a `SCOPE.md` from `new-target.sh`, writes results into that target's gitignored `recon/` folder, and rate-limits active probing (`--rate`, default 10/s). The target's own rate limit always wins. The same folder holds the lab start/stop helpers.
 
 ## Writing a new script
 
