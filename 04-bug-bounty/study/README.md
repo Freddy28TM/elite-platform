@@ -8,13 +8,13 @@
 - [ ] Stage 1: Web Foundations
 - [ ] Stage 2: Burp Suite & Manual Testing
 - [~] Stage 3: Core Web Vulnerabilities (draft lessons written)
-- [ ] Stage 4: APIs & Modern Applications
-- [ ] Stage 5: Reconnaissance & Attack-Surface Mapping
-- [ ] Stage 6: Vulnerability Validation
-- [ ] Stage 7: Professional Report Writing
-- [ ] Stage 8: Authorized Live Testing
-- [ ] Stage 9: Specialization Tracks
-- [ ] Stage 10: Advanced Integration & Research
+- [~] Stage 4: APIs & Modern Applications (draft lessons written)
+- [~] Stage 5: Reconnaissance - [ ] Stage 5: Reconnaissance & Attack-Surface Mapping Attack-Surface Mapping (draft lessons written)
+- [~] Stage 6: Vulnerability Validation (draft lessons written)
+- [~] Stage 7: Professional Report Writing (draft lessons written)
+- [~] Stage 8: Authorized Live Testing (draft lessons written)
+- [~] Stage 9: Specialization Tracks (draft lessons written)
+- [~] Stage 10: Advanced Integration - [ ] Stage 10: Advanced Integration & Research Research (draft lessons written)
 
 ## 🎯 Targets
 
