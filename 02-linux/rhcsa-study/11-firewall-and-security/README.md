@@ -1,33 +1,19 @@
-# Module 11 — Firewall and Security
+# Module 11: Firewall and Security
 
-## Overview
+**Where:** Rocky Linux 10 VM (see `../00-orientation/lab-zero-rhel-vm.md`)
 
-Configure firewalls and secure your system.
+## Lessons
 
-## Essential Commands
+| # | Lesson | Time |
+|---|--------|------|
+| 01 | [firewalld Zones, Services, and Rules](lessons/part-01-firewalld.md) | 60 min |
 
-| # | Command | Purpose |
-|---|---------|---------|
-| 1 | firewall-cmd | — |
-| 2 | ufw status | — |
-| 3 | iptables -L | — |
-| 4 | semanage | — |
-| 5 | firewall-cmd --list-all | — |
+## Objectives
 
-## Learning Objectives
+- [ ] allow only the traffic a server needs, and make the rules survive a reboot.
 
-- [ ] Understand core concepts
-- [ ] Master essential commands
-- [ ] Apply in real scenarios
+## Finished when
 
-## Labs
+You can do each hands-on section from memory, it survives a reboot, and every verification box is ticked. Keep notes in `notes/lesson-notes.md`. The quick reference is [commands.md](commands.md).
 
-See `labs/` folder for hands-on practice.
-
-## Notes
-
-See `notes/` folder for detailed notes.
-
----
-
-**Module Status:** [ ] Not started | [ ] In progress | [ ] Complete
+**Status:** lessons are drafts until every command has been run on the VM.

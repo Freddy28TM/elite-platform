@@ -2,7 +2,7 @@
 
 The full learning path, in order. `./11-scripts/status.sh` reads the status marks below to build `00-progress/STATUS.md`.
 
-Legend: ✅ complete, 🟡 in progress, ⬜ not started. Change the mark when a track or module changes.
+Legend: ✅ complete, 🟡 in progress (being written, or written as a draft and not yet verified), ⬜ not started. Change the mark when a track or module changes.
 
 Each module ends with a hands-on lab and a self-check. Lessons follow `01-docs/STYLE-GUIDE.md` and `12-templates/lesson.md`.
 
@@ -26,21 +26,21 @@ Each module ends with a hands-on lab and a self-check. Lessons follow `01-docs/S
 | A.01 | Linux foundations | Identify a system, move around, read system info | ✅ |
 | A.02 | Shell and command line | Use pipes, redirection, grep, find | ✅ |
 | A.03 | Files and filesystems | Explain the FHS, work with files and links | 🟡 |
-| A.04 | Users, groups, permissions | Manage accounts and permissions, ACLs | ⬜ |
-| A.05 | Processes and services | Control services with systemd | ⬜ |
-| A.06 | Software management | Install and manage packages and repos | ⬜ |
-| A.07 | Networking | Configure and troubleshoot networking | ⬜ |
-| A.08 | SSH and remote administration | Use keys, harden SSH | ⬜ |
-| A.09 | Storage and filesystems | Partition, format, mount | ⬜ |
-| A.10 | LVM and swap | Create and extend logical volumes | ⬜ |
-| A.11 | Firewall and security | Configure firewalld | ⬜ |
-| A.12 | SELinux | Read denials, set contexts and booleans | ⬜ |
-| A.13 | Logs and troubleshooting | Find the cause of a failure from logs | ⬜ |
-| A.14 | Scheduled tasks | Use cron and systemd timers | ⬜ |
-| A.15 | Containers | Run rootless containers with podman | ⬜ |
-| A.16 | Bash automation | Write safe, reusable scripts | ⬜ |
-| A.17 | RHCSA practical | Pass timed mock exams | ⬜ |
-| A.18 | Security application | Apply Linux security to attack and defense | ⬜ |
+| A.04 | Users, groups, permissions | Manage accounts and permissions, ACLs | 🟡 |
+| A.05 | Processes and services | Control services with systemd | 🟡 |
+| A.06 | Software management | Install and manage packages and repos | 🟡 |
+| A.07 | Networking | Configure and troubleshoot networking | 🟡 |
+| A.08 | SSH and remote administration | Use keys, harden SSH | 🟡 |
+| A.09 | Storage and filesystems | Partition, format, mount | 🟡 |
+| A.10 | LVM and swap | Create and extend logical volumes | 🟡 |
+| A.11 | Firewall and security | Configure firewalld | 🟡 |
+| A.12 | SELinux | Read denials, set contexts and booleans | 🟡 |
+| A.13 | Logs and troubleshooting | Find the cause of a failure from logs | 🟡 |
+| A.14 | Scheduled tasks | Use cron and systemd timers | 🟡 |
+| A.15 | Containers | Run rootless containers with podman | 🟡 |
+| A.16 | Bash automation | Write safe, reusable scripts | 🟡 |
+| A.17 | RHCSA practical | Pass timed mock exams | 🟡 |
+| A.18 | Security application | Apply Linux security to attack and defense | 🟡 |
 
 Location: `02-linux/rhcsa-study/`. `02-linux/linux-study/` is a lighter beginner path; see its README for how it relates.
 
@@ -52,9 +52,9 @@ Location: `02-linux/rhcsa-study/`. `02-linux/linux-study/` is a lighter beginner
 | B.02 | Addressing and subnetting | Subnet by hand | 🟡 |
 | B.03 | DNS | Query and reason about DNS records | 🟡 |
 | B.04 | HTTP and TLS | Read an HTTP exchange and a certificate | 🟡 |
-| B.05 | Packet analysis | Capture and filter with tcpdump and Wireshark | ⬜ |
+| B.05 | Packet analysis | Capture and filter with tcpdump and Wireshark | 🟡 |
 | B.06 | Scanning with nmap | Scan safely and interpret results | 🟡 |
-| B.07 | Firewalls and segmentation | Design a simple segmented lab network | ⬜ |
+| B.07 | Firewalls and segmentation | Design a simple segmented lab network | 🟡 |
 
 Location: `03-networking/`. Notes already exist in `06-red-team/01-recon/`; move them here when finished.
 
@@ -117,12 +117,12 @@ Location: `06-red-team/`. Labs only, never on systems you do not own.
 
 | # | Module | You will be able to | Status |
 |---|--------|--------------------|--------|
-| F.01 | Logging fundamentals | Know what to log and where it lives | ⬜ |
-| F.02 | Network detection (Suricata, Zeek) | Write and tune a detection rule | ⬜ |
-| F.03 | Host monitoring (Wazuh, auditd) | Detect suspicious host activity | ⬜ |
-| F.04 | Incident response | Run an incident using a standard process | ⬜ |
-| F.05 | Digital forensics | Acquire and analyze disk and memory | ⬜ |
-| F.06 | Detection engineering | Write Sigma rules mapped to MITRE ATT&CK | ⬜ |
+| F.01 | Logging fundamentals | Know what to log and where it lives | 🟡 |
+| F.02 | Network detection (Suricata, Zeek) | Write and tune a detection rule | 🟡 |
+| F.03 | Host monitoring (Wazuh, auditd) | Detect suspicious host activity | 🟡 |
+| F.04 | Incident response | Run an incident using a standard process | 🟡 |
+| F.05 | Digital forensics | Acquire and analyze disk and memory | 🟡 |
+| F.06 | Detection engineering | Write Sigma rules mapped to MITRE ATT&CK | 🟡 |
 
 Location: `07-blue-team/`. Pair every attack you learn in Tracks C to E with its detection here.
 
@@ -130,10 +130,10 @@ Location: `07-blue-team/`. Pair every attack you learn in Tracks C to E with its
 
 | # | Module | Status |
 |---|--------|--------|
-| G.01 | Risk assessment and risk register | ⬜ |
-| G.02 | NIST CSF and ISO 27001 overview | ⬜ |
-| G.03 | Policies and procedures | ⬜ |
-| G.04 | Audit evidence and reporting | ⬜ |
+| G.01 | Risk assessment and risk register | 🟡 |
+| G.02 | NIST CSF and ISO 27001 overview | 🟡 |
+| G.03 | Policies and procedures | 🟡 |
+| G.04 | Audit evidence and reporting | 🟡 |
 
 Location: `08-grc/`.
 
@@ -141,10 +141,10 @@ Location: `08-grc/`.
 
 | # | Module | Status |
 |---|--------|--------|
-| H.01 | Host-only lab network | ⬜ |
+| H.01 | Host-only lab network | 🟡 |
 | H.02 | Vulnerable targets (Juice Shop, DVWA, Metasploitable) | 🟡 |
-| H.03 | Snapshots and rebuilds | ⬜ |
-| H.04 | Containers for labs | ⬜ |
+| H.03 | Snapshots and rebuilds | 🟡 |
+| H.04 | Containers for labs | 🟡 |
 
 Location: `09-infrastructure/`.
 

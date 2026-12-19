@@ -1,0 +1,10 @@
+## auditd rules for the lab. Install: copy to /etc/audit/rules.d/ and run augenrules --load
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/group -p wa -k identity
+-w /etc/sudoers -p wa -k privilege
+-w /etc/sudoers.d/ -p wa -k privilege
+-w /etc/crontab -p wa -k schedule
+-w /etc/cron.d/ -p wa -k schedule
+-w /etc/systemd/system/ -p wa -k service
+-w /etc/ssh/sshd_config -p wa -k sshconfig

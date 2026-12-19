@@ -1,33 +1,19 @@
-# Module 6 — Software Management
+# Module 06: Software Management
 
-## Overview
+**Where:** Rocky Linux 10 VM (see `../00-orientation/lab-zero-rhel-vm.md`)
 
-Install, update, and remove software packages.
+## Lessons
 
-## Essential Commands
+| # | Lesson | Time |
+|---|--------|------|
+| 01 | [dnf, RPM, Repositories, and Flatpak](lessons/part-01-dnf-repositories-and-flatpak.md) | 75 min |
 
-| # | Command | Purpose |
-|---|---------|---------|
-| 1 | dnf install | — |
-| 2 | dnf remove | — |
-| 3 | dnf search | — |
-| 4 | rpm -qa | — |
-| 5 | apt install | — |
+## Objectives
 
-## Learning Objectives
+- [ ] install, update, and remove software, add a repository by hand, undo a transaction, and manage Flatpak applications.
 
-- [ ] Understand core concepts
-- [ ] Master essential commands
-- [ ] Apply in real scenarios
+## Finished when
 
-## Labs
+You can do each hands-on section from memory, it survives a reboot, and every verification box is ticked. Keep notes in `notes/lesson-notes.md`. The quick reference is [commands.md](commands.md).
 
-See `labs/` folder for hands-on practice.
-
-## Notes
-
-See `notes/` folder for detailed notes.
-
----
-
-**Module Status:** [ ] Not started | [ ] In progress | [ ] Complete
+**Status:** lessons are drafts until every command has been run on the VM.

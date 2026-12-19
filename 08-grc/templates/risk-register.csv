@@ -1,0 +1,2 @@
+id,risk_statement,asset,owner,likelihood,impact,score,treatment,planned_controls,due_date,residual_likelihood,residual_impact,residual_score,status,review_date
+R1,"Because lab notes exist on one disk, a disk failure may lead to losing a year of work",Lab notes,Lab owner,3,4,12,Reduce,"Weekly encrypted backup; quarterly restore test",,3,1,3,Open,

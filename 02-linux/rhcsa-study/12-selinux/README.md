@@ -1,33 +1,19 @@
-# Module 12 — SELinux
+# Module 12: SELinux
 
-## Overview
+**Where:** Rocky Linux 10 VM (see `../00-orientation/lab-zero-rhel-vm.md`)
 
-Understand and manage SELinux security policies.
+## Lessons
 
-## Essential Commands
+| # | Lesson | Time |
+|---|--------|------|
+| 01 | [SELinux Modes, Contexts, Ports, and Booleans](lessons/part-01-selinux.md) | 90 min |
 
-| # | Command | Purpose |
-|---|---------|---------|
-| 1 | getenforce | — |
-| 2 | setenforce | — |
-| 3 | ls -Z | — |
-| 4 | restorecon | — |
-| 5 | semanage fcontext | — |
+## Objectives
 
-## Learning Objectives
+- [ ] diagnose an SELinux denial and fix its cause without turning protection off.
 
-- [ ] Understand core concepts
-- [ ] Master essential commands
-- [ ] Apply in real scenarios
+## Finished when
 
-## Labs
+You can do each hands-on section from memory, it survives a reboot, and every verification box is ticked. Keep notes in `notes/lesson-notes.md`. The quick reference is [commands.md](commands.md).
 
-See `labs/` folder for hands-on practice.
-
-## Notes
-
-See `notes/` folder for detailed notes.
-
----
-
-**Module Status:** [ ] Not started | [ ] In progress | [ ] Complete
+**Status:** lessons are drafts until every command has been run on the VM.

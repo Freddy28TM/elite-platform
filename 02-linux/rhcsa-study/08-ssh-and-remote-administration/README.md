@@ -1,33 +1,19 @@
-# Module 8 — SSH and Remote Administration
+# Module 08: SSH and Remote Administration
 
-## Overview
+**Where:** Rocky Linux 10 VM (see `../00-orientation/lab-zero-rhel-vm.md`)
 
-Securely manage remote systems using SSH.
+## Lessons
 
-## Essential Commands
+| # | Lesson | Time |
+|---|--------|------|
+| 01 | [SSH Keys, File Transfer, and Hardening](lessons/part-01-ssh-keys-transfer-and-hardening.md) | 75 min |
 
-| # | Command | Purpose |
-|---|---------|---------|
-| 1 | ssh | — |
-| 2 | scp | — |
-| 3 | ssh-keygen | — |
-| 4 | ssh-copy-id | — |
-| 5 | systemctl status sshd | — |
+## Objectives
 
-## Learning Objectives
+- [ ] log in with a key, copy files securely, and harden the SSH server without locking yourself out.
 
-- [ ] Understand core concepts
-- [ ] Master essential commands
-- [ ] Apply in real scenarios
+## Finished when
 
-## Labs
+You can do each hands-on section from memory, it survives a reboot, and every verification box is ticked. Keep notes in `notes/lesson-notes.md`. The quick reference is [commands.md](commands.md).
 
-See `labs/` folder for hands-on practice.
-
-## Notes
-
-See `notes/` folder for detailed notes.
-
----
-
-**Module Status:** [ ] Not started | [ ] In progress | [ ] Complete
+**Status:** lessons are drafts until every command has been run on the VM.

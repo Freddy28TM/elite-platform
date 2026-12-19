@@ -1,19 +1,19 @@
-# Module 8 — SSH and Remote Administration Commands
+# Module 08: SSH and Remote Administration - Commands
 
-## Essential Commands
+Taken from the lessons, which explain each one.
 
-| # | Command | Purpose | Example |
-|---|---------|---------|---------|
-| 1 | ssh | — | — |
-| 2 | scp | — | — |
-| 3 | ssh-keygen | — | — |
-| 4 | ssh-copy-id | — | — |
-| 5 | systemctl status sshd | — | — |
+## SSH Keys, File Transfer, and Hardening
 
-## Practice
+| Command | What it does |
+|---------|--------------|
+| `ssh USER@HOST` | Remote login |
+| `ssh-keygen -t ed25519 -C "label"` | Create a key pair |
+| `ssh-copy-id USER@HOST` | Install your public key |
+| `ssh-add` | Load a key into the agent |
+| `scp FILE USER@HOST:PATH` | Copy a file |
+| `rsync -av --dry-run SRC/ USER@HOST:DST/` | Preview a sync; drop `--dry-run` to run it |
+| `ssh-keygen -lf FILE` | Show a key fingerprint |
+| `sudo sshd -t` | Check the server configuration |
+| `sudo sshd -T` | Print the effective configuration |
 
-Practice each command 10 times.
-
-## Real-World Usage
-
-Document how you use these commands in real work.
+In `rsync`, `SRC/` copies the contents and `SRC` copies the directory itself.

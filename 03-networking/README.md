@@ -10,11 +10,11 @@ Track B of `01-docs/CURRICULUM.md`. Everything in security rides on networks, so
 | 02 | `02-addressing-and-subnetting.md` | Subnet IPv4 by hand and check it with a tool | draft |
 | 03 | `03-dns.md` | Query DNS and explain each record type | draft |
 | 04 | `04-http-and-tls.md` | Read an HTTP exchange and a TLS certificate | draft |
-| 05 | Packet analysis (tcpdump, Wireshark) | coming next | not started |
-| 06 | Scanning with nmap | coming next | not started |
-| 07 | Firewalls and segmentation | coming next | not started |
+| 05 | `05-packet-analysis.md` | Capture and filter your own traffic | draft |
+| 06 | Scanning with nmap: see the notes in `06-red-team/01-recon/` | Not yet a full lesson here | in progress |
+| 07 | `07-firewalls-and-segmentation.md` | Design and test a segmented lab network | draft |
 
-Related notes already in `06-red-team/01-recon/` (ports and protocols, packets and firewalls, nmap, common services) feed lessons 05 to 07. Merge them in when those lessons are written.
+Related notes already in `06-red-team/01-recon/` (ports and protocols, packets and firewalls, nmap, common services) support lessons 05 to 07.
 
 ## How to work through a lesson
 

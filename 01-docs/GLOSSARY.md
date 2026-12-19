@@ -68,6 +68,10 @@ Plain-language definitions. Add a term the first time you use it in a lesson.
 | **IR** | Incident response: preparation, detection, containment, eradication, recovery, lessons learned. |
 | **Threat hunting** | Proactively searching for attackers who evaded alerts. |
 | **Sigma** | A vendor-neutral format for writing detection rules. |
+| **False positive** | An alert raised by harmless activity. |
+| **Baseline** | A record of the known good state, used to spot changes. |
+| **Chain of custody** | The record of who held evidence, and when. |
+| **Triage** | Deciding quickly what is real and what comes first. |
 
 ## Governance
 
@@ -77,3 +81,17 @@ Plain-language definitions. Add a term the first time you use it in a lesson.
 | **Risk register** | A table of risks with likelihood, impact, owner, and treatment. |
 | **NIST CSF** | A framework of cybersecurity outcomes (Identify, Protect, Detect, Respond, Recover; v2.0 adds Govern). |
 | **ISO 27001** | An international standard for an information security management system. |
+| **CIS Controls** | A prioritised list of security actions. |
+| **Residual risk** | The risk that remains after controls are applied. |
+| **Statement of Applicability** | The ISO 27001 record of which controls apply, and why. |
+
+## Linux administration
+
+| Term | Meaning |
+|------|---------|
+| **ACL** | Access control list: permissions for extra named users or groups. |
+| **setgid directory** | A directory whose new files inherit its group. |
+| **SELinux context** | The label that decides what a process may do with a file or port. |
+| **LVM** | Logical volume manager: a flexible layer between disks and filesystems. |
+| **systemd unit** | Something systemd manages, such as a service, timer, or mount. |
+| **autofs** | A service that mounts filesystems when they are opened. |

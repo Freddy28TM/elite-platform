@@ -38,9 +38,9 @@ Each lesson follows:
 | 3 | Users, Groups & Privileges | Complete |
 | 4 | Processes & System State | Complete |
 | 5 | Security Observations | Complete |
-| 6 | Controlled Permissions Lab | Pending |
-| 7 | Verification | Pending |
-| 8 | Final Review | Pending |
+| 6 | Controlled Permissions Lab | Written; do the lab |
+| 7 | Verification | Written; do the checks |
+| 8 | Final Review | Written |
 
 ## RHCSA Relevance
 
