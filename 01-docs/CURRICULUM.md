@@ -83,10 +83,10 @@ Location: `04-bug-bounty/study/`. Practice on OWASP Juice Shop before any live p
 | D.01 | Binary basics (ELF, assembly, calling conventions) | Read simple disassembly | 🟡 |
 | D.02 | Static and dynamic analysis | Use Ghidra, radare2, GDB | 🟡 |
 | D.03 | Memory corruption | Explain and exploit a stack buffer overflow in your own lab | 🟡 |
-| D.04 | Protections (NX, canary, ASLR, PIE) | Explain and bypass each in a lab | ⬜ |
+| D.04 | Protections (NX, canary, ASLR, PIE) | Explain and bypass each in a lab | 🟡 |
 | D.05 | ROP and ret2libc | Build a ROP chain | 🟡 |
-| D.06 | Format strings and heap | Exploit simple cases | ⬜ |
-| D.07 | CTF practice | Solve beginner and intermediate challenges | ⬜ |
+| D.06 | Format strings and heap | Exploit simple cases | 🟡 |
+| D.07 | CTF practice | Solve beginner and intermediate challenges | 🟡 |
 
 Location: `05-reverse-engineering/`, writeups in `14-documentation/writeups/`. Only analyze software you wrote, CTF binaries, or samples you are allowed to study.
 

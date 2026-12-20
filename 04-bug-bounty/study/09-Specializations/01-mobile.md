@@ -38,7 +38,7 @@ A mobile app is a client you can take apart. Testing has two halves: the **netwo
 
 ```bash
 adb devices
-adb shell pm list packages | grep <your-app>
+adb shell pm list packages | grep your-app-name
 adb pull /data/app/<path>/base.apk ./app.apk      # your debuggable test app
 apktool d app.apk -o app-src
 jadx -d app-decompiled app.apk

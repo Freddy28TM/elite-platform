@@ -40,7 +40,7 @@ The highest-impact chain you already met: **SSRF → metadata service → tempor
 aws sts get-caller-identity                 # confirm which account you're in
 aws s3 ls                                    # buckets you can see
 # public-access check on a bucket you own:
-aws s3api get-public-access-block --bucket <your-bucket>
+aws s3api get-public-access-block --bucket your-bucket-name
 ```
 
 A broader audit (your account, read-only credentials):
