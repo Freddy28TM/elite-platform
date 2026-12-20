@@ -21,6 +21,33 @@
 
 Legend: ⬜ not started · 🟡 in progress · ✅ done
 
+> **Boxes** = machines *you* root hands-on (your work). Curriculum content below
+> is separate: the lesson material itself.
+
+---
+
+## Curriculum Content (lesson material authored)
+
+All teaching material across the track is written and committed (2026-12-20).
+This is the reference you study from; rooting the boxes is still yours to do.
+
+| Track | Lessons | Status |
+|---|---|---|
+| 01-recon | 7 lessons | ✅ |
+| 02-web-attacks | HTTP/Burp, content discovery, SQLi, LFI/RFI/upload, cmd injection | ✅ |
+| 03-exploitation | searchsploit/PoC, Metasploit, reverse/bind shells, stabilization+transfer | ✅ |
+| 04-password-attacks | wordlists/rules, hash cracking, network login attacks | ✅ |
+| 05-linux-privesc | methodology+linpeas, SUID/caps, cron/PATH/wildcards, sudo/kernel | ✅ |
+| 06-windows-privesc | enumeration, token/Potato, services/perms, stored creds | ✅ |
+| 07-active-directory | fundamentals, enumeration, Kerberoast/AS-REP, PtH/PtT, ACL/delegation, DCSync | ✅ |
+| 08-pivoting | concepts, SSH/proxychains, chisel/ligolo | ✅ |
+| 09-evasion | AV/EDR concepts, obfuscation/LOLBins | ✅ |
+| 10-payloads | reverse-shell reference, msfvenom, Python loaders | ✅ |
+| 11-methodology | master checklist, OSCP exam strategy, techniques log | ✅ |
+| 13-tools | toolkit setup + cheat sheet | ✅ |
+| 14-templates | box-notes, pentest-report | ✅ |
+| 15-mock-exams | exam format/rules, report template | ✅ |
+
 ---
 
 ## Week 1 — Foundations, Networking, First Blood

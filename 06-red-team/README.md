@@ -73,6 +73,15 @@ Become a competent, employable red team operator who can:
 
 ---
 
+## Curriculum status
+
+All lesson tracks (`01`–`10`) plus methodology, tools, templates, and mock-exam
+material are authored and committed. Each lesson follows the house template
+(concept → commands → demonstration → hands-on → verification → check-yourself →
+ethics → documentation → troubleshooting), is lab-only, and cross-links the
+others into full OSCP attack chains. What remains is the hands-on work: root the
+boxes and run the mock exams.
+
 ## Progress
 
 See `00-roadmap/progress-tracker.md` for live tracking.
