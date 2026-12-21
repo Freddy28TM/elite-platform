@@ -4,7 +4,7 @@ status: draft
 level: intermediate
 time: 120 min
 created: 2026-12-20
-prerequisites: [05-reverse-engineering/lessons/02-format-strings-and-heap]
+prerequisites: [05-reverse-engineering/lessons/06-format-strings-and-heap]
 tools: [pwntools, gdb, radare2, one_gadget]
 lab-safe: yes
 ---

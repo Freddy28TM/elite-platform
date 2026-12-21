@@ -4,7 +4,7 @@ status: draft
 level: advanced
 time: 120 min
 created: 2026-12-20
-prerequisites: [05-reverse-engineering/exploits/buffer-overflow]
+prerequisites: [05-reverse-engineering/lessons/03-memory-corruption-stack-overflow]
 tools: [checksec, gdb, pwntools, readelf]
 lab-safe: yes
 ---

@@ -4,7 +4,7 @@ status: draft
 level: advanced
 time: 150 min
 created: 2026-12-20
-prerequisites: [05-reverse-engineering/lessons/01-protections-and-mitigations]
+prerequisites: [05-reverse-engineering/lessons/05-rop-and-ret2libc]
 tools: [gdb, pwntools, radare2]
 lab-safe: yes
 ---
