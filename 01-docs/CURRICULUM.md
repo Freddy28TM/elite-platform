@@ -48,13 +48,13 @@ Location: `02-linux/rhcsa-study/`. `02-linux/linux-study/` is a lighter beginner
 
 | # | Module | You will be able to | Status |
 |---|--------|--------------------|--------|
-| B.01 | How networks work (OSI, TCP/IP) | Trace a packet end to end | 🟡 |
-| B.02 | Addressing and subnetting | Subnet by hand | 🟡 |
-| B.03 | DNS | Query and reason about DNS records | 🟡 |
-| B.04 | HTTP and TLS | Read an HTTP exchange and a certificate | 🟡 |
-| B.05 | Packet analysis | Capture and filter with tcpdump and Wireshark | 🟡 |
-| B.06 | Scanning with nmap | Scan safely and interpret results | 🟡 |
-| B.07 | Firewalls and segmentation | Design a simple segmented lab network | 🟡 |
+| B.01 | How networks work (OSI, TCP/IP) | Trace a packet end to end | ✅ |
+| B.02 | Addressing and subnetting | Subnet by hand | ✅ |
+| B.03 | DNS | Query and reason about DNS records | ✅ |
+| B.04 | HTTP and TLS | Read an HTTP exchange and a certificate | ✅ |
+| B.05 | Packet analysis | Capture and filter with tcpdump and Wireshark | ✅ |
+| B.06 | Scanning with nmap | Scan safely and interpret results | ✅ |
+| B.07 | Firewalls and segmentation | Design a simple segmented lab network | ✅ |
 
 Location: `03-networking/`. Notes already exist in `06-red-team/01-recon/`; move them here when finished.
 
@@ -94,22 +94,22 @@ Location: `05-reverse-engineering/`, writeups in `14-documentation/writeups/`. O
 
 | # | Module | Status |
 |---|--------|--------|
-| E.00 | Roadmap and tracker | 🟡 |
-| E.01 | Recon and enumeration | 🟡 |
-| E.02 | Web attacks | ⬜ |
-| E.03 | Exploitation | ⬜ |
-| E.04 | Password attacks | ⬜ |
-| E.05 | Linux privilege escalation | ⬜ |
-| E.06 | Windows privilege escalation | ⬜ |
-| E.07 | Active Directory | ⬜ |
-| E.08 | Pivoting and tunneling | ⬜ |
-| E.09 | Evasion | ⬜ |
-| E.10 | Payloads | ⬜ |
-| E.11 | Methodology and checklists | 🟡 |
-| E.12 | Labs (Metasploitable and others) | 🟡 |
-| E.13 | Tools | ⬜ |
-| E.14 | Report templates | ⬜ |
-| E.15 | Mock exams | ⬜ |
+| E.00 | Roadmap and tracker | ✅ |
+| E.01 | Recon and enumeration | ✅ |
+| E.02 | Web attacks | ✅ |
+| E.03 | Exploitation | ✅ |
+| E.04 | Password attacks | ✅ |
+| E.05 | Linux privilege escalation | ✅ |
+| E.06 | Windows privilege escalation | ✅ |
+| E.07 | Active Directory | ✅ |
+| E.08 | Pivoting and tunneling | ✅ |
+| E.09 | Evasion | ✅ |
+| E.10 | Payloads | ✅ |
+| E.11 | Methodology and checklists | ✅ |
+| E.12 | Labs (Metasploitable and others) | ✅ |
+| E.13 | Tools | ✅ |
+| E.14 | Report templates | ✅ |
+| E.15 | Mock exams | ✅ |
 
 Location: `06-red-team/`. Labs only, never on systems you do not own.
 
@@ -117,12 +117,12 @@ Location: `06-red-team/`. Labs only, never on systems you do not own.
 
 | # | Module | You will be able to | Status |
 |---|--------|--------------------|--------|
-| F.01 | Logging fundamentals | Know what to log and where it lives | 🟡 |
-| F.02 | Network detection (Suricata, Zeek) | Write and tune a detection rule | 🟡 |
-| F.03 | Host monitoring (Wazuh, auditd) | Detect suspicious host activity | 🟡 |
-| F.04 | Incident response | Run an incident using a standard process | 🟡 |
-| F.05 | Digital forensics | Acquire and analyze disk and memory | 🟡 |
-| F.06 | Detection engineering | Write Sigma rules mapped to MITRE ATT&CK | 🟡 |
+| F.01 | Logging fundamentals | Know what to log and where it lives | ✅ |
+| F.02 | Network detection (Suricata, Zeek) | Write and tune a detection rule | ✅ |
+| F.03 | Host monitoring (Wazuh, auditd) | Detect suspicious host activity | ✅ |
+| F.04 | Incident response | Run an incident using a standard process | ✅ |
+| F.05 | Digital forensics | Acquire and analyze disk and memory | ✅ |
+| F.06 | Detection engineering | Write Sigma rules mapped to MITRE ATT&CK | ✅ |
 
 Location: `07-blue-team/`. Pair every attack you learn in Tracks C to E with its detection here.
 
