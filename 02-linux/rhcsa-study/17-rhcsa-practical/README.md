@@ -16,8 +16,12 @@
 | File | Purpose |
 |------|---------|
 | [mock-exams/mock-exam-01.md](mock-exams/mock-exam-01.md) | 16 tasks |
-| [mock-exams/check-mock-01.sh](mock-exams/check-mock-01.sh) | Read-only checker, run on the VM |
+| [mock-exams/check-mock-01.sh](mock-exams/check-mock-01.sh) | Read-only checker for exam 01, run on the VM |
+| [mock-exams/mock-exam-02.md](mock-exams/mock-exam-02.md) | 16 tasks (independent set) |
+| [mock-exams/check-mock-02.sh](mock-exams/check-mock-02.sh) | Read-only checker for exam 02, run on the VM |
 | [troubleshooting/break-fix.md](troubleshooting/break-fix.md) | Faults to create and repair |
 | [checklists/exam-day.md](checklists/exam-day.md) | Time plan and final checks |
 
-Aim for at least 85% twice, on different days, before booking.
+Take the two mock exams on **different days** (revert to a clean snapshot each
+time). Aim for at least 85% on both before booking. The one-page
+[command reference](../COMMAND-REFERENCE.md) is your cram sheet.

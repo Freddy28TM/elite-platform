@@ -130,10 +130,10 @@ Location: `07-blue-team/`. Pair every attack you learn in Tracks C to E with its
 
 | # | Module | Status |
 |---|--------|--------|
-| G.01 | Risk assessment and risk register | 🟡 |
-| G.02 | NIST CSF and ISO 27001 overview | 🟡 |
-| G.03 | Policies and procedures | 🟡 |
-| G.04 | Audit evidence and reporting | 🟡 |
+| G.01 | Risk assessment and risk register | ✅ |
+| G.02 | NIST CSF and ISO 27001 overview | ✅ |
+| G.03 | Policies and procedures | ✅ |
+| G.04 | Audit evidence and reporting | ✅ |
 
 Location: `08-grc/`.
 
@@ -141,10 +141,10 @@ Location: `08-grc/`.
 
 | # | Module | Status |
 |---|--------|--------|
-| H.01 | Host-only lab network | 🟡 |
-| H.02 | Vulnerable targets (Juice Shop, DVWA, Metasploitable) | 🟡 |
-| H.03 | Snapshots and rebuilds | 🟡 |
-| H.04 | Containers for labs | 🟡 |
+| H.01 | Host-only lab network | ✅ |
+| H.02 | Vulnerable targets (Juice Shop, DVWA, Metasploitable) | ✅ |
+| H.03 | Snapshots and rebuilds | ✅ |
+| H.04 | Containers for labs | ✅ |
 
 Location: `09-infrastructure/`.
 
