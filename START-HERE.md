@@ -42,8 +42,8 @@ If step 4 prints `[FAIL]` lines, fix those first. Each line says what to do.
 ## Pick your path
 
 - **Total beginner:** follow `01-docs/CURRICULUM.md` from Track A (Linux) downward. Do not skip ahead.
-- **Already know Linux:** start at Track B (Web and bug bounty) or Track C (reverse engineering).
-- **Defender:** start at Track A, then jump to Track E (blue team).
+- **Already know Linux:** start at Track B (networking), then Track C (web and bug bounty) or Track D (reverse engineering).
+- **Defender:** do Tracks A and B, then jump to Track F (blue team) and Track G (GRC).
 - **Instructor handing this to a student:** read `01-docs/HANDOFF.md`.
 
 ## Daily workflow (workstation mode)
@@ -67,8 +67,8 @@ git add -A && git commit -m "describe what you learned or built"
 | `04-bug-bounty/` | Web and API testing course, targets, scripts |
 | `05-reverse-engineering/` | Binary analysis and exploit development |
 | `06-red-team/` | Offensive operations course |
-| `07-blue-team/` | Detection, incident response, forensics — *planned, no lessons yet* |
-| `08-grc/` | Governance, risk, compliance — *planned, no lessons yet* |
+| `07-blue-team/` | Detection, incident response, forensics (draft lessons) |
+| `08-grc/` | Governance, risk, compliance (draft lessons) |
 | `09-infrastructure/` | Lab network and vulnerable practice targets |
 | `10-tools/` | Notes on third-party tools (the tools themselves are not in git) |
 | `11-scripts/` | Automation: bootstrap, doctor, new-target, new-lesson, status |

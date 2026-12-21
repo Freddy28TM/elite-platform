@@ -1,19 +1,17 @@
-# Module 15 — Containers Commands
+# Module 15: Containers - Commands
 
-## Essential Commands
+Taken from the lessons, which explain each one.
 
-| # | Command | Purpose | Example |
-|---|---------|---------|---------|
-| 1 | podman run | — | — |
-| 2 | podman ps | — | — |
-| 3 | podman images | — | — |
-| 4 | podman stop | — | — |
-| 5 | podman exec | — | — |
+## Rootless Containers with Podman
 
-## Practice
-
-Practice each command 10 times.
-
-## Real-World Usage
-
-Document how you use these commands in real work.
+| Command | What it does |
+|---------|--------------|
+| `podman pull IMAGE` | Download an image |
+| `podman run -d --name N -p 8080:80 IMAGE` | Run in the background with a published port |
+| `podman ps -a` | List containers |
+| `podman logs N` | Show output |
+| `podman exec -it N sh` | Open a shell inside |
+| `podman stop N` / `rm N` | Stop / delete |
+| `podman images` / `rmi` | List / delete images |
+| `podman build -t NAME .` | Build from a `Containerfile` |
+| `loginctl enable-linger USER` | Let user services run without a login |

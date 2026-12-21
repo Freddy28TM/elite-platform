@@ -1,0 +1,34 @@
+title: Potential SeImpersonate Abuse (Service Account Spawns Shell)
+id: 8f2b1c4a-3d7e-4b1a-9c2f-1a2b3c4d5e07
+status: experimental
+description: >
+  Detects a service account (IIS/MSSQL) or a Potato-style tool parent spawning
+  cmd/powershell, indicative of SeImpersonate abuse to SYSTEM (06-red-team 06.02).
+references:
+  - https://attack.mitre.org/techniques/T1134/001/
+author: Elite Platform
+date: 2026-12-21
+tags:
+  - attack.privilege-escalation
+  - attack.t1134.001
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection_parent:
+    ParentImage|endswith:
+      - '\w3wp.exe'
+      - '\sqlservr.exe'
+  selection_tool:
+    Image|endswith:
+      - '\PrintSpoofer64.exe'
+      - '\GodPotato.exe'
+      - '\JuicyPotato.exe'
+  selection_child:
+    Image|endswith:
+      - '\cmd.exe'
+      - '\powershell.exe'
+  condition: (selection_parent and selection_child) or selection_tool
+falsepositives:
+  - Some web apps legitimately shell out; baseline per application
+level: high

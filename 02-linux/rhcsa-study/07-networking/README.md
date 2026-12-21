@@ -1,33 +1,19 @@
-# Module 7 — Networking
+# Module 07: Networking
 
-## Overview
+**Where:** Rocky Linux 10 VM (see `../00-orientation/lab-zero-rhel-vm.md`)
 
-Configure and troubleshoot network interfaces.
+## Lessons
 
-## Essential Commands
+| # | Lesson | Time |
+|---|--------|------|
+| 01 | [Network Configuration with nmcli, Hostnames, and Troubleshooting](lessons/part-01-nmcli-hostnames-and-troubleshooting.md) | 75 min |
 
-| # | Command | Purpose |
-|---|---------|---------|
-| 1 | ip a | — |
-| 2 | nmcli | — |
-| 3 | ping | — |
-| 4 | ss -tlnp | — |
-| 5 | cat /etc/resolv.conf | — |
+## Objectives
 
-## Learning Objectives
+- [ ] set persistent IPv4 and IPv6 addresses, configure name resolution, and diagnose a broken connection in order.
 
-- [ ] Understand core concepts
-- [ ] Master essential commands
-- [ ] Apply in real scenarios
+## Finished when
 
-## Labs
+You can do each hands-on section from memory, it survives a reboot, and every verification box is ticked. Keep notes in `notes/lesson-notes.md`. The quick reference is [commands.md](commands.md).
 
-See `labs/` folder for hands-on practice.
-
-## Notes
-
-See `notes/` folder for detailed notes.
-
----
-
-**Module Status:** [ ] Not started | [ ] In progress | [ ] Complete
+**Status:** lessons are drafts until every command has been run on the VM.

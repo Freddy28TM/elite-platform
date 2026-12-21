@@ -1,19 +1,19 @@
-# Module 6 — Software Management Commands
+# Module 06: Software Management - Commands
 
-## Essential Commands
+Taken from the lessons, which explain each one.
 
-| # | Command | Purpose | Example |
-|---|---------|---------|---------|
-| 1 | dnf install | — | — |
-| 2 | dnf remove | — | — |
-| 3 | dnf search | — | — |
-| 4 | rpm -qa | — | — |
-| 5 | apt install | — | — |
+## dnf, RPM, Repositories, and Flatpak
 
-## Practice
-
-Practice each command 10 times.
-
-## Real-World Usage
-
-Document how you use these commands in real work.
+| Command | What it does |
+|---------|--------------|
+| `dnf search WORD` / `info PKG` | Find / describe |
+| `dnf install PKG` / `remove PKG` | Install / remove |
+| `dnf upgrade` | Update everything |
+| `dnf provides '*/semanage'` | Which package supplies a file |
+| `dnf repolist` | Enabled repositories |
+| `dnf history` / `history undo ID` | Review / reverse a transaction |
+| `rpm -qa` / `-ql PKG` / `-qc PKG` | All packages / its files / its config files |
+| `rpm -qf FILE` | Which package owns a file |
+| `rpm -V PKG` | Compare installed files with the package |
+| `flatpak remote-add --if-not-exists NAME URL` | Add a Flatpak remote |
+| `flatpak install REMOTE APP` / `list` / `update` / `uninstall` | Manage applications |

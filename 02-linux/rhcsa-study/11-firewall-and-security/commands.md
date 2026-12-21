@@ -1,19 +1,19 @@
-# Module 11 — Firewall and Security Commands
+# Module 11: Firewall and Security - Commands
 
-## Essential Commands
+Taken from the lessons, which explain each one.
 
-| # | Command | Purpose | Example |
-|---|---------|---------|---------|
-| 1 | firewall-cmd | — | — |
-| 2 | ufw status | — | — |
-| 3 | iptables -L | — | — |
-| 4 | semanage | — | — |
-| 5 | firewall-cmd --list-all | — | — |
+## firewalld Zones, Services, and Rules
 
-## Practice
+| Command | What it does |
+|---------|--------------|
+| `firewall-cmd --state` | Is it running? |
+| `firewall-cmd --get-active-zones` | Zones in use |
+| `firewall-cmd --list-all` | Rules in the default zone |
+| `firewall-cmd --permanent --add-service=http` | Allow a service |
+| `firewall-cmd --permanent --add-port=8080/tcp` | Allow a port |
+| `firewall-cmd --permanent --remove-service=X` | Remove a rule |
+| `firewall-cmd --permanent --zone=Z --add-source=CIDR` | Bind addresses to a zone |
+| `firewall-cmd --reload` | Load the permanent rules |
+| `firewall-cmd --runtime-to-permanent` | Save what is active |
 
-Practice each command 10 times.
-
-## Real-World Usage
-
-Document how you use these commands in real work.
+Parrot and Debian users often see `ufw` instead. The ideas are the same, but the exam uses firewalld.

@@ -1,0 +1,31 @@
+title: Potential Kerberoasting via Service Ticket Request (RC4)
+id: 8f2b1c4a-3d7e-4b1a-9c2f-1a2b3c4d5e05
+status: experimental
+description: >
+  Detects Kerberos service-ticket (TGS) requests using weak RC4 encryption,
+  the signature of Kerberoasting (06-red-team 07.03). Pairs with that attack:
+  the attacker requests TGS for SPN accounts to crack offline.
+references:
+  - https://attack.mitre.org/techniques/T1558/003/
+author: Elite Platform
+date: 2026-12-21
+tags:
+  - attack.credential-access
+  - attack.t1558.003
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID: 4769
+    TicketEncryptionType: '0x17'   # RC4-HMAC
+    TicketOptions: '0x40810000'
+  filter_machine:
+    ServiceName|endswith: '$'       # machine accounts (normal)
+  filter_krbtgt:
+    ServiceName: 'krbtgt'
+  condition: selection and not 1 of filter_*
+falsepositives:
+  - Legacy applications or accounts that still negotiate RC4
+  - Baseline and tune to the specific SPN accounts in your domain
+level: high

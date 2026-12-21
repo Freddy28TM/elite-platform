@@ -1,33 +1,21 @@
-# Module 9 — Storage and Filesystems
+# Module 09: Storage and Filesystems
 
-## Overview
+**Where:** Rocky Linux 10 VM (see `../00-orientation/lab-zero-rhel-vm.md`)
 
-Manage disks, partitions, and filesystems.
+## Lessons
 
-## Essential Commands
+| # | Lesson | Time |
+|---|--------|------|
+| 01 | [Partitions, Filesystems, and fstab](lessons/part-01-partitions-filesystems-and-fstab.md) | 90 min |
+| 02 | [NFS Mounts and autofs](lessons/part-02-nfs-and-autofs.md) | 60 min |
 
-| # | Command | Purpose |
-|---|---------|---------|
-| 1 | lsblk | — |
-| 2 | df -h | — |
-| 3 | du -sh | — |
-| 4 | mount | — |
-| 5 | umount | — |
+## Objectives
 
-## Learning Objectives
+- [ ] partition a spare disk, format it as XFS, ext4, or VFAT, and mount it so it survives a reboot.
+- [ ] mount a network share by hand, at boot, and on demand.
 
-- [ ] Understand core concepts
-- [ ] Master essential commands
-- [ ] Apply in real scenarios
+## Finished when
 
-## Labs
+You can do each hands-on section from memory, it survives a reboot, and every verification box is ticked. Keep notes in `notes/lesson-notes.md`. The quick reference is [commands.md](commands.md).
 
-See `labs/` folder for hands-on practice.
-
-## Notes
-
-See `notes/` folder for detailed notes.
-
----
-
-**Module Status:** [ ] Not started | [ ] In progress | [ ] Complete
+**Status:** lessons are drafts until every command has been run on the VM.

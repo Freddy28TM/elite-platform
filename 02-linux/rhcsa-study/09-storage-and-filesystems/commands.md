@@ -1,19 +1,30 @@
-# Module 9 — Storage and Filesystems Commands
+# Module 09: Storage and Filesystems - Commands
 
-## Essential Commands
+Taken from the lessons, which explain each one.
 
-| # | Command | Purpose | Example |
-|---|---------|---------|---------|
-| 1 | lsblk | — | — |
-| 2 | df -h | — | — |
-| 3 | du -sh | — | — |
-| 4 | mount | — | — |
-| 5 | umount | — | — |
+## Partitions, Filesystems, and fstab
 
-## Practice
+| Command | What it does |
+|---------|--------------|
+| `lsblk -f` | Disks, filesystems, UUIDs, mounts |
+| `parted -s DISK mklabel gpt` | New partition table (**erases the disk**) |
+| `parted -s DISK mkpart NAME START END` | Create a partition |
+| `parted -s DISK rm N` | Delete partition N |
+| `udevadm settle` | Wait for the new device names |
+| `mkfs.xfs` / `mkfs.ext4` / `mkfs.vfat` | Create a filesystem |
+| `blkid DEV` | Show UUID and type |
+| `xfs_admin -L` / `e2label` | Set a label |
+| `mount -a` | Mount everything in fstab |
+| `findmnt --verify` | Check fstab for mistakes |
+| `df -hT` / `du -sh DIR` | Free space / directory size |
 
-Practice each command 10 times.
+## NFS Mounts and autofs
 
-## Real-World Usage
-
-Document how you use these commands in real work.
+| Command | What it does |
+|---------|--------------|
+| `dnf install nfs-utils autofs` | Install the tools |
+| `exportfs -rav` | Re-read `/etc/exports` (server) |
+| `showmount -e HOST` | List exports, if the server allows it |
+| `mount -t nfs HOST:/PATH DIR` | Mount by hand |
+| `systemctl enable --now autofs` | Start on-demand mounting |
+| `systemctl reload autofs` | Re-read the maps |

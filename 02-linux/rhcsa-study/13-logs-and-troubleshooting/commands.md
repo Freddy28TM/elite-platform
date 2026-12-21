@@ -1,19 +1,19 @@
-# Module 13 — Logs and Troubleshooting Commands
+# Module 13: Logs and Troubleshooting - Commands
 
-## Essential Commands
+Taken from the lessons, which explain each one.
 
-| # | Command | Purpose | Example |
-|---|---------|---------|---------|
-| 1 | journalctl -xe | — | — |
-| 2 | tail -f | — | — |
-| 3 | dmesg | — | — |
-| 4 | grep | — | — |
-| 5 | systemctl status | — | — |
+## Journals, Log Files, and a Troubleshooting Method
 
-## Practice
-
-Practice each command 10 times.
-
-## Real-World Usage
-
-Document how you use these commands in real work.
+| Command | What it does |
+|---------|--------------|
+| `journalctl -u UNIT -b` | One service, this boot |
+| `journalctl -p err -b` | Errors and worse |
+| `journalctl --since "1 hour ago"` | By time |
+| `journalctl -f` | Follow live |
+| `journalctl --list-boots` | Boots on record |
+| `journalctl -b -1` | Previous boot |
+| `journalctl -k` / `dmesg -T` | Kernel messages |
+| `journalctl --disk-usage` | Space used |
+| `tail -f FILE` | Follow a text log |
+| `logger -t TAG "text"` | Write a test message |
+| `last` / `lastb` | Successful / failed logins |

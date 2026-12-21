@@ -1,0 +1,23 @@
+title: Change Under Sudoers Directory
+id: 5d0a6a2e-6f0b-4a53-9a1c-0c5f4c7e2b11
+status: experimental
+description: Detects audited writes to sudo configuration using the lab audit key.
+references:
+  - https://attack.mitre.org/techniques/T1548/003/
+author: Elite Platform
+date: 2026-12-19
+tags:
+  - attack.privilege-escalation
+  - attack.t1548.003
+logsource:
+  product: linux
+  service: auditd
+detection:
+  selection:
+    type: SYSCALL
+    key: privilege
+    success: 'yes'
+  condition: selection
+falsepositives:
+  - Planned administration and configuration management
+level: medium

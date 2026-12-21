@@ -1,13 +1,20 @@
-# targets
+# targets — Real programme workspaces
 
-One folder per real target, created with `./11-scripts/new-target.sh <name> <policy-url>`.
+> Nothing here authorizes testing. A target may be tested **only** while its
+> own `SCOPE.md` says so, and only within the hosts and rules that file records.
 
-| Folder | Meaning |
-|--------|---------|
-| `01-active/<name>/` | Targets you are working on. Needs `SCOPE.md`. |
-| `02-old/<name>/` | Finished targets. |
-| `03-crypto-wallet/<name>/` | Specialized (web3 and wallet) targets. |
+Layout:
 
-Contents of `01-active/<name>/` and `02-old/<name>/` are ignored by git (they come from real targets and may be confidential). Only this README and scope notes for public programs that were committed before the rule stay tracked.
+```
+01-active/<name>/     programmes you are working now
+03-crypto-wallet/<name>/
+  SCOPE.md            scope, rules, required headers — written before any traffic
+  notes.md            working notes
+  findings/           drafted reports
+  recon/  scans/      tool output (gitignored)
+```
 
-See `04-bug-bounty/README.md` for the full workflow and `01-docs/ETHICS-AND-LEGAL.md` for the rules.
+Create a workspace with `../../11-scripts/new-target.sh <name>`. Recon, scan,
+and evidence folders are gitignored so raw target data never enters version
+control. Where a programme forbids automation or AI tools, that rule is binding
+and overrides any script in this repo.

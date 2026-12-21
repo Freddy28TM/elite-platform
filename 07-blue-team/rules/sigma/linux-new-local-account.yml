@@ -1,0 +1,23 @@
+title: Local Account Created or Modified
+id: 8f2b1c4a-3d7e-4b1a-9c2f-1a2b3c4d5e01
+status: experimental
+description: Detects audited writes to /etc/passwd, /etc/shadow, or /etc/group via the lab audit key 'identity'. A new or altered local account is a common persistence and privilege step.
+references:
+  - https://attack.mitre.org/techniques/T1136/001/
+author: Elite Platform
+date: 2026-12-21
+tags:
+  - attack.persistence
+  - attack.t1136.001
+logsource:
+  product: linux
+  service: auditd
+detection:
+  selection:
+    type: SYSCALL
+    key: identity
+    success: 'yes'
+  condition: selection
+falsepositives:
+  - Legitimate user administration (useradd/usermod) and configuration management
+level: medium

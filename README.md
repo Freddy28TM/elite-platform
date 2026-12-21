@@ -50,8 +50,8 @@ elite-platform/
 ├── 04-bug-bounty/          Web and API testing course, targets, scripts
 ├── 05-reverse-engineering/ Binary analysis and exploit development
 ├── 06-red-team/            Offensive operations course
-├── 07-blue-team/           Detection, IR, forensics (planned)
-├── 08-grc/                 Governance, risk, compliance (planned)
+├── 07-blue-team/           Detection, IR, forensics
+├── 08-grc/                 Governance, risk, compliance
 ├── 09-infrastructure/      Lab network and practice targets
 ├── 10-tools/               Notes on third-party tools (not in git)
 ├── 11-scripts/             Automation: bootstrap, doctor, new-target, new-lesson, status
@@ -131,8 +131,8 @@ Every lesson: concept, why it matters, demonstration, hands-on practice, verific
 
 ## Roadmap
 
-**Short term:** finish RHCSA modules 03 to 06; fill Track B networking; complete the bug bounty foundation lessons.
-**Mid term:** RHCSA certification; first documented practice engagement; blue team lab.
+**Short term:** run and verify the draft lessons on the lab VMs — RHCSA (Track A), GRC (G), and infrastructure (H) are the remaining drafts to validate hands-on. The offensive (C, D, E), networking (B), and blue-team (F) course material is written; work the labs and root the boxes.
+**Mid term:** RHCSA certification; first documented practice engagement; stand up the blue-team detection lab from `07-blue-team/ATTACK-DETECTION-MAP.md`.
 **Long term:** OSCP; specialized domain labs; contribute tooling back to the community.
 
 ---

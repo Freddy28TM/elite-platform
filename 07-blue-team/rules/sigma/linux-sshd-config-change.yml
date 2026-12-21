@@ -1,0 +1,23 @@
+title: SSH Server Configuration Changed
+id: 8f2b1c4a-3d7e-4b1a-9c2f-1a2b3c4d5e04
+status: experimental
+description: Detects audited writes to /etc/ssh/sshd_config via the lab audit key 'sshconfig'. Attackers weaken SSH (PermitRootLogin, AuthorizedKeysFile) for access or persistence.
+references:
+  - https://attack.mitre.org/techniques/T1098/004/
+author: Elite Platform
+date: 2026-12-21
+tags:
+  - attack.persistence
+  - attack.t1098.004
+logsource:
+  product: linux
+  service: auditd
+detection:
+  selection:
+    type: SYSCALL
+    key: sshconfig
+    success: 'yes'
+  condition: selection
+falsepositives:
+  - Legitimate SSH hardening and configuration management
+level: medium

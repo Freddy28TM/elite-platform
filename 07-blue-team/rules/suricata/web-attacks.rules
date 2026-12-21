@@ -1,0 +1,17 @@
+# Lab web-attack detection rules — pair with 04-bug-bounty and 06-red-team 02.
+# Local SIDs use the range 1000000-1999999. Review/tune before any real use.
+
+# SQL injection: UNION SELECT in a URI (06-red-team 02.03)
+alert http any any -> $HOME_NET any (msg:"LAB SQLi UNION SELECT in URI"; flow:established,to_server; http.uri; content:"union"; nocase; content:"select"; nocase; distance:0; classtype:web-application-attack; sid:1000010; rev:1;)
+
+# OS command injection: shell metacharacters + common command in URI (02.05)
+alert http any any -> $HOME_NET any (msg:"LAB command injection pattern in URI"; flow:established,to_server; http.uri; pcre:"/(;|\|%7C|%3B|%26%26)\s*(id|whoami|cat|uname|nc|bash|sh)\b/i"; classtype:web-application-attack; sid:1000011; rev:1;)
+
+# Path traversal / LFI (02.04)
+alert http any any -> $HOME_NET any (msg:"LAB path traversal in URI"; flow:established,to_server; http.uri; content:"../"; classtype:web-application-attack; sid:1000012; rev:1;)
+
+# Local file read via PHP wrapper (02.04)
+alert http any any -> $HOME_NET any (msg:"LAB php filter wrapper (LFI source read)"; flow:established,to_server; http.uri; content:"php://filter"; nocase; classtype:web-application-attack; sid:1000013; rev:1;)
+
+# Directory brute force: many 404s from one source (02.02)
+alert http $HOME_NET any -> any any (msg:"LAB content discovery - many 404s"; flow:established,to_client; http.stat_code; content:"404"; threshold:type both, track by_dest, count 40, seconds 10; classtype:attempted-recon; sid:1000014; rev:1;)
