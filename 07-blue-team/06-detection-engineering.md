@@ -63,10 +63,17 @@ sudo rm /etc/sudoers.d/zz-test
 
 | Behaviour | ATT&CK | Data | Rule | Tested |
 |-----------|--------|------|------|--------|
-| Sudo rule changed | T1548.003 | auditd `privilege` | Yes | |
-| Local account created | T1136.001 | auditd `identity` | To do | |
-| Systemd service added | T1543.002 | auditd `service` | To do | |
-| Cron job added | T1053.003 | auditd `schedule` | To do | |
+| Sudo rule changed | T1548.003 | auditd `privilege` | `sigma/linux-new-sudoers-file.yml` | |
+| Local account created | T1136.001 | auditd `identity` | `sigma/linux-new-local-account.yml` | |
+| Systemd service added | T1543.002 | auditd `service` | `sigma/linux-new-systemd-service.yml` | |
+| Cron job added | T1053.003 | auditd `schedule` | `sigma/linux-new-cron-job.yml` | |
+| sshd_config weakened | T1098.004 | auditd `sshconfig` | `sigma/linux-sshd-config-change.yml` | |
+
+The rows above now ship as rule files in `rules/sigma/`; your job in the practice
+section is to give each a positive and a negative test and record the dates. The
+`rules/` library also includes Windows detections (Kerberoasting, certutil
+download, Potato abuse) that pair with the `06-red-team` attacks — see
+[`ATTACK-DETECTION-MAP.md`](ATTACK-DETECTION-MAP.md).
 
 ## 5. Hands-on practice
 

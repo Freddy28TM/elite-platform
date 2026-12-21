@@ -1,0 +1,24 @@
+title: Cron Job Created or Modified
+id: 8f2b1c4a-3d7e-4b1a-9c2f-1a2b3c4d5e03
+status: experimental
+description: Detects audited writes to /etc/crontab or /etc/cron.d/ via the lab audit key 'schedule'. A planted cron job is classic Linux persistence and a privilege path (see 06-red-team 05.03).
+references:
+  - https://attack.mitre.org/techniques/T1053/003/
+author: Elite Platform
+date: 2026-12-21
+tags:
+  - attack.persistence
+  - attack.execution
+  - attack.t1053.003
+logsource:
+  product: linux
+  service: auditd
+detection:
+  selection:
+    type: SYSCALL
+    key: schedule
+    success: 'yes'
+  condition: selection
+falsepositives:
+  - Legitimate scheduled-task administration and configuration management
+level: medium

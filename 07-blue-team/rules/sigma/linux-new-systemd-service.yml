@@ -1,0 +1,24 @@
+title: Systemd Service Unit Created or Modified
+id: 8f2b1c4a-3d7e-4b1a-9c2f-1a2b3c4d5e02
+status: experimental
+description: Detects audited writes under /etc/systemd/system/ via the lab audit key 'service'. Attackers add a unit for persistence or to run code as root.
+references:
+  - https://attack.mitre.org/techniques/T1543/002/
+author: Elite Platform
+date: 2026-12-21
+tags:
+  - attack.persistence
+  - attack.privilege-escalation
+  - attack.t1543.002
+logsource:
+  product: linux
+  service: auditd
+detection:
+  selection:
+    type: SYSCALL
+    key: service
+    success: 'yes'
+  condition: selection
+falsepositives:
+  - Package installation and legitimate service management
+level: medium
