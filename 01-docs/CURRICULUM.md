@@ -62,17 +62,17 @@ Location: `03-networking/`. Notes already exist in `06-red-team/01-recon/`; move
 
 | # | Module | You will be able to | Status |
 |---|--------|--------------------|--------|
-| C.00 | Project foundation and rules of engagement | Read a policy and write `SCOPE.md` | 🟡 |
-| C.01 | Web foundations | Explain how HTTP, cookies, sessions work | 🟡 |
-| C.02 | Burp Suite | Intercept, modify, replay requests | 🟡 |
-| C.03 | Core vulnerabilities | Find and explain XSS, SQLi, IDOR, CSRF, SSRF, auth flaws | 🟡 |
-| C.04 | APIs and modern apps | Test REST and GraphQL | 🟡 |
-| C.05 | Reconnaissance | Map an attack surface within scope | 🟡 |
-| C.06 | Vulnerability validation | Prove impact without harm | 🟡 |
-| C.07 | Report writing | Write a report triagers accept | 🟡 |
-| C.08 | Authorized live testing | Run a full engagement on a real program | 🟡 |
-| C.09 | Specializations | Mobile, cloud, web3 | 🟡 |
-| C.10 | Advanced integration | Automate recon and triage | 🟡 |
+| C.00 | Project foundation and rules of engagement | Read a policy and write `SCOPE.md` | ✅ |
+| C.01 | Web foundations | Explain how HTTP, cookies, sessions work | ✅ |
+| C.02 | Burp Suite | Intercept, modify, replay requests | ✅ |
+| C.03 | Core vulnerabilities | Find and explain XSS, SQLi, IDOR, CSRF, SSRF, auth flaws | ✅ |
+| C.04 | APIs and modern apps | Test REST and GraphQL | ✅ |
+| C.05 | Reconnaissance | Map an attack surface within scope | ✅ |
+| C.06 | Vulnerability validation | Prove impact without harm | ✅ |
+| C.07 | Report writing | Write a report triagers accept | ✅ |
+| C.08 | Authorized live testing | Run a full engagement on a real program | ✅ |
+| C.09 | Specializations | Mobile, cloud, web3 | ✅ |
+| C.10 | Advanced integration | Automate recon and triage | ✅ |
 
 Location: `04-bug-bounty/study/`. Practice on OWASP Juice Shop before any live program.
 
