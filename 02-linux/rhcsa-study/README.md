@@ -19,6 +19,12 @@ No overwhelm. One module at a time. Practice daily.
 
 ---
 
+## Quick references
+
+- [COMMAND-REFERENCE.md](COMMAND-REFERENCE.md) — every essential command across all 18 modules on one page (exam cram sheet).
+- [00-orientation/exam-objective-map.md](00-orientation/exam-objective-map.md) — EX200 objectives mapped to modules.
+- [17-rhcsa-practical/](17-rhcsa-practical/) — two timed mock exams with read-only checkers, break-fix drills, and an exam-day checklist.
+
 ## The 18 Modules (In Order)
 
 | # | Module | Commands | Priority |
